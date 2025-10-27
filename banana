@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HuyMythicIOS</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background: url("https://i.imgur.com/HxGx8Gk.jpeg") center/cover no-repeat fixed;
+      min-height: 100vh;
+      color: white;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Hiệu ứng sao */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(white 1px, transparent 1px);
+      background-size: 3px 3px;
+      opacity: 0.2;
+      animation: stars 60s linear infinite;
+      z-index: 0;
+    }
+
+    @keyframes stars {
+      from {
+        background-position: 0 0;
+      }
+      to {
+        background-position: 1000px 1000px;
+      }
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      padding-top: 60px;
+      position: relative;
+      z-index: 1;
+    }
+
+    h1 {
+      font-size: 3rem;
+      font-weight: 900;
+      color: cyan;
+      text-shadow: 0 0 15px cyan, 0 0 25px cyan;
+      letter-spacing: 1px;
+    }
+
+    p.subtitle {
+      color: #ff6969;
+      margin-top: 10px;
+      font-size: 1.1rem;
+    }
+
+    /* Container danh sách */
+    .container {
+      width: 90%;
+      max-width: 500px;
+      margin: 50px auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      z-index: 1;
+      position: relative;
+    }
+
+    /* Card */
+    .card {
+      display: flex;
+      align-items: center;
+      background: rgba(0, 0, 0, 0.4);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 15px;
+      padding: 10px 15px;
+      backdrop-filter: blur(8px);
+      transition: transform 0.2s, background 0.3s;
+      text-decoration: none;
+      color: white;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+      background: rgba(0, 255, 255, 0.15);
+    }
+
+    .avatar {
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-right: 15px;
+    }
+
+    .info h3 {
+      font-size: 1.1rem;
+      margin-bottom: 5px;
+      color: #fff;
+    }
+
+    .info p {
+      color: #ccc;
+      font-size: 0.9rem;
+    }
+
+    .coming {
+      background: rgba(0, 30, 150, 0.5);
+    }
+
+    footer {
+      text-align: center;
+      color: #ccc;
+      font-size: 0.9rem;
+      margin-top: 50px;
+      z-index: 1;
+      position: relative;
+    }
+
+    footer a {
+      color: cyan;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HuyMythicIOS</h1>
+    <p class="subtitle">Tôi Là <b style="color:white;">Code HTML And CSS</b></p>
+  </header>
+
+  <div class="container">
+    <a href="#" class="card">
+      <img src="https://i.imgur.com/ovK1P3E.jpeg" class="avatar" alt="avatar" />
+      <div class="info">
+        <h3>DeltaVN V38 HuyMythic (24/10)</h3>
+        <p>Nhấn để tải</p>
+      </div>
+    </a>
+
+    <a href="#" class="card">
+      <img src="https://i.imgur.com/ovK1P3E.jpeg" class="avatar" alt="avatar" />
+      <div class="info">
+        <h3>KrnVN V19 HuyMythic (21/10)</h3>
+        <p>Nhấn để tải</p>
+      </div>
+    </a>
+
+    <a href="#" class="card">
+      <img src="https://i.imgur.com/ovK1P3E.jpeg" class="avatar" alt="avatar" />
+      <div class="info">
+        <h3>Esign V3</h3>
+        <p>Nhấn để tải</p>
+      </div>
+    </a>
+
+    <div class="card coming">
+      <img src="https://via.placeholder.com/55/0066ff/ffffff?text=QH" class="avatar" />
+      <div class="info">
+        <h3>Coming Soon</h3>
+        <p>Đang cập nhật</p>
+      </div>
+    </div>
+
+    <div class="card coming">
+      <img src="https://via.placeholder.com/55/0066ff/ffffff?text=QH" class="avatar" />
+      <div class="info">
+        <h3>Coming Soon</h3>
+        <p>Đang cập nhật</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 HuyMythicIOS | Thiết kế bởi <a href="#">BananaCat</a></p>
+  </footer>
+</body>
+</html>
